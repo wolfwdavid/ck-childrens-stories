@@ -1,0 +1,15 @@
+{
+	"slug": "childrens-stories",
+	"name": "Children's Stories",
+	"version": "1.0.0",
+	"blurb": "Children's story drafts by Cosmic Kitty, including The Messy Princesses and Home Is Where the Food Is, with notes on printing and publishers.",
+	"repo": "wolfwdavid/ck-childrens-stories",
+	"live": "https://wolfwdavid.github.io/ck-childrens-stories/",
+	"data": {
+		"kind": "collection",
+		"notes": 7,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
